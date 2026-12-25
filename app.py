@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-from src.data import ROOT
+from data import ROOT
 
 st.set_page_config(page_title="Fraud Detection", layout="wide")
 st.title("Transaction fraud detection")
