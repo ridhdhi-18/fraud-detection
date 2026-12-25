@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent
 REAL_CSV = ROOT / "data" / "creditcard.csv"
 DB = ROOT / "data" / "transactions.db"
 FEATURES = [f"V{i}" for i in range(1, 29)] + ["Amount"]
