@@ -6,7 +6,7 @@ from sklearn.metrics import average_precision_score, precision_recall_curve, roc
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
-from src.data import FEATURES, ROOT, load_data
+from data import FEATURES, ROOT, load_data
 
 df, source = load_data()
 
